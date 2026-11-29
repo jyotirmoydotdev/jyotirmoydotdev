@@ -4,6 +4,11 @@ import { blogs } from "@/data";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 
+// @next-codemod-ignore Cache Components adoption: this segment temporarily allows blocking.
+// Remove this opt-out after verifying the segment passes validation without it.
+// See: https://nextjs.org/docs/app/guides/migrating-to-cache-components
+export const instant = false;
+
 export default async function Page({
   params,
 }: {
@@ -44,4 +49,4 @@ export function generateStaticParams() {
   });
 }
 
-export const dynamicParams = false;
+// export const dynamicParams = false;

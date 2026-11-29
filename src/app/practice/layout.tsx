@@ -1,6 +1,11 @@
 import React, { ReactNode } from 'react'
 import type { Metadata } from 'next'
 
+// @next-codemod-ignore Cache Components adoption: this segment temporarily allows blocking.
+// Remove this opt-out after verifying the segment passes validation without it.
+// See: https://nextjs.org/docs/app/guides/migrating-to-cache-components
+export const instant = false;
+
 export const metadata: Metadata = {
   title: "Practice - Jyotirmoy Barman",
   description: "Sharpen your coding skills with curated Solutions by Jyotirmoy Barman. Dive into algorithm problems, explore efficient solutions, and boost your problem-solving prowess.",

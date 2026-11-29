@@ -10,6 +10,11 @@ import rushlane3 from '@/../public/image/rushlane-3.png'
 import rushlane4 from '@/../public/image/rushlane-4.png'
 import rushlane5 from '@/../public/image/rushlane-5.png'
 
+// @next-codemod-ignore Cache Components adoption: this segment temporarily allows blocking.
+// Remove this opt-out after verifying the segment passes validation without it.
+// See: https://nextjs.org/docs/app/guides/migrating-to-cache-components
+export const instant = false;
+
 function Page() {
   const images = [
     rushlane1,

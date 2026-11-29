@@ -8,7 +8,7 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
         pre: ({ children }) => {
             if (!children) return null;
 
-            const childProps = (children as React.ReactElement).props;
+            const childProps = (children as React.ReactElement<any>).props;
             const language = childProps.className
                 ? childProps.className.replace('language-', '')
                 : '';
@@ -73,10 +73,10 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
             return <h1 className='text-3xl py-3 font-black font-sans'>{children}</h1>
         },
         h2: ({ children }) => {
-            return <h2 id={String(children).toLowerCase().replace(/\s+/g, '-')}>{children}</h2>
+            return <h2 id={String(children).toLowerCase().replace(/\s+/g, '-')}>{children}</h2>;
         },
         h3: ({ children }) => {
-            return <h3 id={String(children).toLowerCase().replace(/\s+/g, '-')}>{children}</h3>
+            return <h3 id={String(children).toLowerCase().replace(/\s+/g, '-')}>{children}</h3>;
         },
         a: ({ children, ...props}) => {
             return (

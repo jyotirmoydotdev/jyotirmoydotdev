@@ -12,6 +12,11 @@ import { AppSidebar } from "@/components/app-sidebar"
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar"
 import Header from "@/components/header";
 
+// @next-codemod-ignore Cache Components adoption: this segment temporarily allows blocking.
+// Remove this opt-out after verifying the segment passes validation without it.
+// See: https://nextjs.org/docs/app/guides/migrating-to-cache-components
+// export const instant = false;
+
 const geistSans = localFont({
   src: "../fonts/GeistVF.woff",
   variable: "--font-geist-sans",
@@ -25,6 +30,7 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://jyotirmoy.dev"),
   title: "Jyotirmoy Barman - Developer & Creator",
   description:
     "Discover the world of Jyotirmoy Barman, a passionate developer crafting innovative web experiences. Explore projects, blogs, and more at jyotirmoy.dev.",

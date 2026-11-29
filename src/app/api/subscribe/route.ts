@@ -70,7 +70,7 @@ export async function POST(request: Request) {
             from: 'Jyotirmoy <newsletter@jyotirmoy.dev>',
             to: [email],
             subject: "Welcome to Jyotirmoy.dev Newsletter!",
-            react: EmailTemplate({ email: email }) as React.ReactElement,
+            react: EmailTemplate({ email: email }) as React.ReactElement<any>,
             headers: {
                 "List-Unsubscribe": `<mailto:unsubscribe@jyotirmoy.dev?subject=unsubscribe&email=${email}>`,
             }

@@ -1,7 +1,12 @@
 import React, { ReactNode } from 'react'
 import type { Metadata } from 'next'
 import { Capitalize } from '@/lib/misc'
- 
+
+// @next-codemod-ignore Cache Components adoption: this segment temporarily allows blocking.
+// Remove this opt-out after verifying the segment passes validation without it.
+// See: https://nextjs.org/docs/app/guides/migrating-to-cache-components
+export const instant = false;
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
     const slug = (await params).slug
     return {
@@ -20,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
             canonical: `https://jyotirmoy.dev/practice/${slug}`
         }
     }
-};
+}
 
 const Layout = ({children}:{children:ReactNode}) => {
     return (
@@ -29,5 +34,5 @@ const Layout = ({children}:{children:ReactNode}) => {
       </div>
     )
   }
-  
-  export default Layout
+
+export default Layout
