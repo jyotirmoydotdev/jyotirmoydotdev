@@ -416,7 +416,7 @@ export const Resume: ResumeType = {
       status: "Production",
       title: "Rushlane: Food-in & Grocery",
       subTitle: "A Food Delivery application.",
-      path: "/about/projects/rushlane",
+      path: "/myprojects/rushlane",
       link: null,
       source: null,
       bullets: [
@@ -444,7 +444,7 @@ export const Resume: ResumeType = {
       title: "Vendogen",
       subTitle:
         "A full business software that is built for the next generation entrepreneurs.",
-      path: "/about/projects/vendogen",
+      path: "/myprojects/vendogen",
       link: "https://vendogen.com",
       source: null,
       bullets: [
